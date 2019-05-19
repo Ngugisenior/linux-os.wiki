@@ -1,15 +1,1 @@
-<!DOCTYPE html>
-<html>
-<head>
-	<title>Linux-Os</title>
-	<style type="text/css">
-		body{
-			background-color: darkblue;
-			color: azure
-		}
-	</style>
-</head>
-<body>
-Welcome to the linux-os wiki!
-</body>
-</html>
+Linux-Os
